@@ -1,19 +1,19 @@
-# RPG Battle System
+# RPG Battle System (Python OOP)
 
-Small console RPG built with Python and OOP.
+A console-based RPG battle game built with Python and Object-Oriented Programming.
 
 Features:
 
-Multiple playable heroes
-Random monster encounters
-Turn-based combat system
-Weapon system
-Spell casting system
-Inventory management
-Consumable items
-Monster classes using inheritance
-Multi-file project structure
-Character and monster databases
+* Multiple playable heroes
+* Random monster encounters
+* Turn-based combat system
+* Weapon system
+* Spell casting system
+* Inventory management
+* Consumable items
+* Monster classes using inheritance
+* Multi-file project structure
+* Character and monster databases
 
 Concepts Used:
 - Classes
